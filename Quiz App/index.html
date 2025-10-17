@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz App</title>
+</head>
+<body>
+    <center>
+<div style="border: 2px solid black; background-color: rgb(8, 131, 131);
+color: white;">
+      <h2>Quiz Application</h2>
+</div>
+
+
+      <h3 id="quest"></h3>
+<br>
+  <input value="1" onclick="Pak()" name="options" type="radio">
+  <label id="opt1"></label><br>
+<hr width="50%">
+  <input value="2" onclick="Pak()" name="options" type="radio">
+  <label id="opt2"></label><br>
+<hr width="50%">
+  <input value="3" onclick="Pak()" name="options" type="radio">
+  <label id="opt3"></label><br>
+<hr width="50%">
+  <button disabled id="butt" onclick="nextQue()">Next</button>
+</center>
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="app.js"></script>
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+</html>
+
+
+<style>
+  #butt {
+    width: 180px;
+    height: 35px;
+    border-radius: 40px;
+    border: 2px solid blue;
+    background: white;
+    cursor: pointer;
+  }
+</style>
